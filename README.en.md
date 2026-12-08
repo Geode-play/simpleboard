@@ -23,12 +23,12 @@ Built-in support for two handwritten styles whose visual language is rooted in t
 <table>
   <tr>
     <td width="50%">
-      <img src="./examples/images/showcase-dark-carousel.gif" alt="Dark Chalkboard Showcase Preview" />
-      <p align="center"><sub><b>Dark Chalkboard · Showcase Preview</b></sub></p>
+      <img src="./examples/images/showcase-dark-carousel.gif" alt="Reconstructed chalkboard slides from Maryna Viazovska’s lecture" />
+      <p align="center"><sub><b>Dark Chalkboard · Maryna Viazovska Lecture Reconstruction</b></sub></p>
     </td>
     <td width="50%">
-      <img src="./examples/images/showcase-light-carousel.gif" alt="Light Ink Notes Showcase Preview" />
-      <p align="center"><sub><b>Light Ink Notes · Showcase Preview</b></sub></p>
+      <img src="./examples/images/showcase-light-carousel.gif" alt="Reconstructed handwritten slides from Hong Wang’s lecture" />
+      <p align="center"><sub><b>Light Ink Notes · Hong Wang Lecture Reconstruction</b></sub></p>
     </td>
   </tr>
 </table>

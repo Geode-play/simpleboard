@@ -23,12 +23,12 @@
 <table>
   <tr>
     <td width="50%">
-      <img src="./examples/images/showcase-dark-carousel.gif" alt="深色粉笔板书示例轮播" />
-      <p align="center"><sub><b>深色粉笔板书 · 示例轮播</b></sub></p>
+      <img src="./examples/images/showcase-dark-carousel.gif" alt="Maryna Viazovska 深色板书复刻稿轮播" />
+      <p align="center"><sub><b>深色粉笔板书 · Maryna Viazovska 手稿复刻</b></sub></p>
     </td>
     <td width="50%">
-      <img src="./examples/images/showcase-light-carousel.gif" alt="浅色手写讲义示例轮播" />
-      <p align="center"><sub><b>浅色手写讲义 · 示例轮播</b></sub></p>
+      <img src="./examples/images/showcase-light-carousel.gif" alt="王虹浅色手写讲义复刻稿轮播" />
+      <p align="center"><sub><b>浅色手写讲义 · 王虹手稿复刻</b></sub></p>
     </td>
   </tr>
 </table>
