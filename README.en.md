@@ -15,10 +15,10 @@ An Agent Skill that turns ideas, notes, and derivations into clean, **100% edita
 
 ## Two Visual Styles
 
-Built-in support for two handwritten styles whose visual language is rooted in the public lecture notes of two mathematicians:
+Both handwritten styles draw on public mathematics lectures by Fields Medalists.
 
-- **Dark Chalkboard** — Rooted in Fields Medalist **Maryna Viazovska**'s blackboard lectures. *Best for math/physics derivations, systems architecture, AI concepts, and dark-mode talks.*
-- **Light Ink Notes** — Rooted in mathematician **Hong Wang**'s handwritten iPad lecture notes. *Best for study sheets, language notes, worked problems, and printing.*
+- **Dark Chalkboard** — Based on the handwritten slides of 2022 Fields Medalist **Maryna Viazovska** for her prize lecture at ICM 2022 in Helsinki. [On Discrete Fourier Uniqueness Sets in Euclidean Space](https://www.youtube.com/watch?v=Uh2gqiEC6eM&t=26142s)
+- **Light Ink Notes** — Based on the handwritten slides of 2026 Fields Medalist **Hong Wang** for her invited lecture at ICM 2026 in Philadelphia. [Restricted Orthogonal Projections](https://www.youtube.com/watch?v=jAkrFOp2BtE)
 
 <table>
   <tr>

@@ -15,10 +15,10 @@
 
 ## 两套视觉风格
 
-内置两套手写风格，视觉语言分别源于两位数学家的公开学术演讲手稿：
+两套手写风格都源于菲尔兹奖得主的公开数学演讲手稿。
 
-- **深色粉笔板书（Dark Chalkboard）** — 源于菲尔兹奖得主 **Maryna Viazovska** 的黑板演讲板书。*适合数理推导、系统架构、AI 原理与暗色演示。*
-- **浅色手写讲义（Light Ink Notes）** — 源于数学家 **王虹（Hong Wang）** 的 iPad 手写讲义。*适合学科笔记、英语语法、解题讲义与打印阅读。*
+- **深色粉笔板书（Dark Chalkboard）** — 源于 2022 年菲尔兹奖得主 **Maryna Viazovska** 在赫尔辛基国际数学家大会（ICM 2022）的获奖报告手稿。 [On Discrete Fourier Uniqueness Sets in Euclidean Space](https://www.youtube.com/watch?v=Uh2gqiEC6eM&t=26142s)
+- **浅色手写讲义（Light Ink Notes）** — 源于 2026 年菲尔兹奖得主 **王虹（Hong Wang）** 在费城国际数学家大会（ICM 2026）的特邀报告手稿。 [Restricted Orthogonal Projections](https://www.youtube.com/watch?v=jAkrFOp2BtE)
 
 <table>
   <tr>
