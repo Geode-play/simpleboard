@@ -1,0 +1,1672 @@
+{
+  "type": "excalidraw",
+  "version": 2,
+  "source": "https://excalidraw.com",
+  "elements": [
+    {
+      "id": "p_comp",
+      "type": "frame",
+      "x": 0,
+      "y": 0,
+      "width": 1280,
+      "height": 720,
+      "angle": 0,
+      "strokeColor": "#666666",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "roughness": 0,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": null,
+      "roundness": null,
+      "seed": 1138,
+      "version": 1,
+      "versionNonce": 1275,
+      "isDeleted": false,
+      "boundElements": null,
+      "updated": 1796510000000,
+      "link": null,
+      "locked": false,
+      "name": "复利效应：为什么前期几乎看不出变化？"
+    },
+    {
+      "id": "cp_title",
+      "type": "text",
+      "x": 118.0,
+      "y": 56.0,
+      "width": 616.0,
+      "height": 44.5,
+      "angle": 0,
+      "strokeColor": "#f3f2ec",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 1,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": "p_comp",
+      "roundness": null,
+      "seed": 1412,
+      "version": 1,
+      "versionNonce": 1549,
+      "isDeleted": false,
+      "boundElements": null,
+      "updated": 1796510000000,
+      "link": null,
+      "locked": false,
+      "text": "复利效应：为什么前期几乎看不出变化？",
+      "originalText": "复利效应：为什么前期几乎看不出变化？",
+      "fontSize": 34,
+      "fontFamily": 5,
+      "textAlign": "left",
+      "verticalAlign": "top",
+      "containerId": null,
+      "autoResize": true,
+      "lineHeight": 1.25
+    },
+    {
+      "id": "cp_sub",
+      "type": "text",
+      "x": 118.0,
+      "y": 108.0,
+      "width": 384.0,
+      "height": 25.8,
+      "angle": 0,
+      "strokeColor": "#a3a6a0",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 1,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": "p_comp",
+      "roundness": null,
+      "seed": 1686,
+      "version": 1,
+      "versionNonce": 1823,
+      "isDeleted": false,
+      "boundElements": null,
+      "updated": 1796510000000,
+      "link": null,
+      "locked": false,
+      "text": "线性增长按加法匀速前进，复利按比例滚雪球",
+      "originalText": "线性增长按加法匀速前进，复利按比例滚雪球",
+      "fontSize": 19,
+      "fontFamily": 5,
+      "textAlign": "left",
+      "verticalAlign": "top",
+      "containerId": null,
+      "autoResize": true,
+      "lineHeight": 1.25
+    },
+    {
+      "id": "cp_ax-y",
+      "type": "arrow",
+      "x": 170.0,
+      "y": 554.0,
+      "width": 0,
+      "height": 374,
+      "angle": 0,
+      "strokeColor": "#f3f2ec",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 1.8,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": "p_comp",
+      "roundness": null,
+      "seed": 1960,
+      "version": 1,
+      "versionNonce": 2097,
+      "isDeleted": false,
+      "boundElements": null,
+      "updated": 1796510000000,
+      "link": null,
+      "locked": false,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          -374
+        ]
+      ],
+      "lastCommittedPoint": null,
+      "startBinding": null,
+      "endBinding": null,
+      "startArrowhead": null,
+      "endArrowhead": "arrow"
+    },
+    {
+      "id": "cp_ax-x",
+      "type": "arrow",
+      "x": 156.0,
+      "y": 540.0,
+      "width": 569,
+      "height": 0,
+      "angle": 0,
+      "strokeColor": "#f3f2ec",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 1.8,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": "p_comp",
+      "roundness": null,
+      "seed": 2234,
+      "version": 1,
+      "versionNonce": 2371,
+      "isDeleted": false,
+      "boundElements": null,
+      "updated": 1796510000000,
+      "link": null,
+      "locked": false,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          569,
+          0
+        ]
+      ],
+      "lastCommittedPoint": null,
+      "startBinding": null,
+      "endBinding": null,
+      "startArrowhead": null,
+      "endArrowhead": "arrow"
+    },
+    {
+      "id": "cp_ax-yl",
+      "type": "text",
+      "x": 84.0,
+      "y": 176.0,
+      "width": 76.0,
+      "height": 24.5,
+      "angle": 0,
+      "strokeColor": "#f3f2ec",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 1,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": "p_comp",
+      "roundness": null,
+      "seed": 2508,
+      "version": 1,
+      "versionNonce": 2645,
+      "isDeleted": false,
+      "boundElements": null,
+      "updated": 1796510000000,
+      "link": null,
+      "locked": false,
+      "text": "累积结果",
+      "originalText": "累积结果",
+      "fontSize": 18,
+      "fontFamily": 5,
+      "textAlign": "left",
+      "verticalAlign": "top",
+      "containerId": null,
+      "autoResize": true,
+      "lineHeight": 1.25
+    },
+    {
+      "id": "cp_ax-xl",
+      "type": "text",
+      "x": 733.0,
+      "y": 528.0,
+      "width": 57.4,
+      "height": 24.5,
+      "angle": 0,
+      "strokeColor": "#f3f2ec",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 1,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": "p_comp",
+      "roundness": null,
+      "seed": 2782,
+      "version": 1,
+      "versionNonce": 2919,
+      "isDeleted": false,
+      "boundElements": null,
+      "updated": 1796510000000,
+      "link": null,
+      "locked": false,
+      "text": "时间 n",
+      "originalText": "时间 n",
+      "fontSize": 18,
+      "fontFamily": 5,
+      "textAlign": "left",
+      "verticalAlign": "top",
+      "containerId": null,
+      "autoResize": true,
+      "lineHeight": 1.25
+    },
+    {
+      "id": "cp_valley_fill",
+      "type": "line",
+      "x": 170.0,
+      "y": 540.0,
+      "width": 348.0,
+      "height": 137.12,
+      "angle": 0,
+      "strokeColor": "transparent",
+      "backgroundColor": "#92d852",
+      "fillStyle": "solid",
+      "strokeWidth": 0,
+      "strokeStyle": "solid",
+      "roughness": 0,
+      "opacity": 18,
+      "groupIds": [],
+      "frameId": "p_comp",
+      "roundness": null,
+      "seed": 3056,
+      "version": 1,
+      "versionNonce": 3193,
+      "isDeleted": false,
+      "boundElements": null,
+      "updated": 1796510000000,
+      "link": null,
+      "locked": false,
+      "points": [
+        [
+          0.0,
+          0.0
+        ],
+        [
+          17.25,
+          -6.8
+        ],
+        [
+          42.0,
+          -16.56
+        ],
+        [
+          69.75,
+          -27.54
+        ],
+        [
+          96.0,
+          -38.0
+        ],
+        [
+          120.38,
+          -47.84
+        ],
+        [
+          145.0,
+          -57.88
+        ],
+        [
+          169.12,
+          -67.72
+        ],
+        [
+          192.0,
+          -77.0
+        ],
+        [
+          213.5,
+          -85.66
+        ],
+        [
+          234.0,
+          -93.88
+        ],
+        [
+          253.5,
+          -101.66
+        ],
+        [
+          272.0,
+          -109.0
+        ],
+        [
+          292.12,
+          -117.5
+        ],
+        [
+          313.0,
+          -126.62
+        ],
+        [
+          329.38,
+          -133.19
+        ],
+        [
+          336.0,
+          -134.0
+        ],
+        [
+          329.38,
+          -126.59
+        ],
+        [
+          313.0,
+          -113.19
+        ],
+        [
+          292.12,
+          -97.7
+        ],
+        [
+          272.0,
+          -84.0
+        ],
+        [
+          253.5,
+          -72.66
+        ],
+        [
+          234.0,
+          -61.75
+        ],
+        [
+          213.5,
+          -51.47
+        ],
+        [
+          192.0,
+          -42.0
+        ],
+        [
+          169.12,
+          -33.23
+        ],
+        [
+          145.0,
+          -25.12
+        ],
+        [
+          120.38,
+          -17.95
+        ],
+        [
+          96.0,
+          -12.0
+        ],
+        [
+          69.75,
+          -7.45
+        ],
+        [
+          42.0,
+          -4.12
+        ],
+        [
+          17.25,
+          -1.73
+        ],
+        [
+          0.0,
+          0.0
+        ],
+        [
+          -9.0,
+          1.73
+        ],
+        [
+          -12.0,
+          3.12
+        ],
+        [
+          -9.0,
+          2.95
+        ],
+        [
+          0.0,
+          0.0
+        ]
+      ],
+      "lastCommittedPoint": null,
+      "startBinding": null,
+      "endBinding": null,
+      "startArrowhead": null,
+      "endArrowhead": null
+    },
+    {
+      "id": "cp_gap_fill",
+      "type": "line",
+      "x": 506.0,
+      "y": 406.0,
+      "width": 175.78,
+      "height": 218.3,
+      "angle": 0,
+      "strokeColor": "transparent",
+      "backgroundColor": "#f78b94",
+      "fillStyle": "solid",
+      "strokeWidth": 0,
+      "strokeStyle": "solid",
+      "roughness": 0,
+      "opacity": 20,
+      "groupIds": [],
+      "frameId": "p_comp",
+      "roundness": null,
+      "seed": 3330,
+      "version": 1,
+      "versionNonce": 3467,
+      "isDeleted": false,
+      "boundElements": null,
+      "updated": 1796510000000,
+      "link": null,
+      "locked": false,
+      "points": [
+        [
+          0.0,
+          0.0
+        ],
+        [
+          16.96,
+          -18.59
+        ],
+        [
+          41.04,
+          -45.19
+        ],
+        [
+          64.0,
+          -72.0
+        ],
+        [
+          83.19,
+          -96.81
+        ],
+        [
+          101.26,
+          -121.85
+        ],
+        [
+          118.0,
+          -146.0
+        ],
+        [
+          134.44,
+          -176.52
+        ],
+        [
+          149.56,
+          -206.15
+        ],
+        [
+          160.0,
+          -212.0
+        ],
+        [
+          166.67,
+          -174.44
+        ],
+        [
+          168.67,
+          -113.11
+        ],
+        [
+          160.0,
+          -64.0
+        ],
+        [
+          133.93,
+          -42.74
+        ],
+        [
+          97.19,
+          -33.7
+        ],
+        [
+          64.0,
+          -26.0
+        ],
+        [
+          37.93,
+          -15.48
+        ],
+        [
+          15.41,
+          -6.3
+        ],
+        [
+          0.0,
+          0.0
+        ],
+        [
+          -7.11,
+          4.59
+        ],
+        [
+          -7.11,
+          6.3
+        ],
+        [
+          0.0,
+          0.0
+        ]
+      ],
+      "lastCommittedPoint": null,
+      "startBinding": null,
+      "endBinding": null,
+      "startArrowhead": null,
+      "endArrowhead": null
+    },
+    {
+      "id": "cp_lin",
+      "type": "line",
+      "x": 170.0,
+      "y": 540.0,
+      "width": 524,
+      "height": 210,
+      "angle": 0,
+      "strokeColor": "#5ca8ff",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 2.6,
+      "strokeStyle": "dashed",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": "p_comp",
+      "roundness": null,
+      "seed": 3604,
+      "version": 1,
+      "versionNonce": 3741,
+      "isDeleted": false,
+      "boundElements": null,
+      "updated": 1796510000000,
+      "link": null,
+      "locked": false,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          524,
+          -210
+        ]
+      ],
+      "lastCommittedPoint": null,
+      "startBinding": null,
+      "endBinding": null,
+      "startArrowhead": null,
+      "endArrowhead": null
+    },
+    {
+      "id": "cp_exp",
+      "type": "line",
+      "x": 170.0,
+      "y": 540.0,
+      "width": 496.0,
+      "height": 346.0,
+      "angle": 0,
+      "strokeColor": "#f78b94",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 3.2,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": "p_comp",
+      "roundness": null,
+      "seed": 3878,
+      "version": 1,
+      "versionNonce": 4015,
+      "isDeleted": false,
+      "boundElements": null,
+      "updated": 1796510000000,
+      "link": null,
+      "locked": false,
+      "points": [
+        [
+          0.0,
+          0.0
+        ],
+        [
+          10.44,
+          -1.1
+        ],
+        [
+          24.89,
+          -2.44
+        ],
+        [
+          42.0,
+          -4.12
+        ],
+        [
+          60.44,
+          -6.22
+        ],
+        [
+          78.89,
+          -8.82
+        ],
+        [
+          96.0,
+          -12.0
+        ],
+        [
+          112.19,
+          -15.82
+        ],
+        [
+          128.59,
+          -20.22
+        ],
+        [
+          145.0,
+          -25.12
+        ],
+        [
+          161.19,
+          -30.44
+        ],
+        [
+          176.93,
+          -36.1
+        ],
+        [
+          192.0,
+          -42.0
+        ],
+        [
+          206.44,
+          -48.21
+        ],
+        [
+          220.44,
+          -54.81
+        ],
+        [
+          234.0,
+          -61.75
+        ],
+        [
+          247.11,
+          -68.96
+        ],
+        [
+          259.78,
+          -76.4
+        ],
+        [
+          272.0,
+          -84.0
+        ],
+        [
+          283.59,
+          -91.62
+        ],
+        [
+          294.52,
+          -99.26
+        ],
+        [
+          305.0,
+          -107.12
+        ],
+        [
+          315.26,
+          -115.41
+        ],
+        [
+          325.52,
+          -124.3
+        ],
+        [
+          336.0,
+          -134.0
+        ],
+        [
+          346.78,
+          -144.7
+        ],
+        [
+          357.7,
+          -156.3
+        ],
+        [
+          368.62,
+          -168.5
+        ],
+        [
+          379.41,
+          -181.04
+        ],
+        [
+          389.91,
+          -193.63
+        ],
+        [
+          400.0,
+          -206.0
+        ],
+        [
+          409.72,
+          -218.31
+        ],
+        [
+          419.19,
+          -230.81
+        ],
+        [
+          428.38,
+          -243.38
+        ],
+        [
+          437.26,
+          -255.85
+        ],
+        [
+          445.81,
+          -268.11
+        ],
+        [
+          454.0,
+          -280.0
+        ],
+        [
+          462.18,
+          -292.23
+        ],
+        [
+          470.44,
+          -305.04
+        ],
+        [
+          478.38,
+          -317.62
+        ],
+        [
+          485.56,
+          -329.19
+        ],
+        [
+          491.57,
+          -338.91
+        ],
+        [
+          496.0,
+          -346.0
+        ]
+      ],
+      "lastCommittedPoint": null,
+      "startBinding": null,
+      "endBinding": null,
+      "startArrowhead": null,
+      "endArrowhead": null
+    },
+    {
+      "id": "cp_inf_drop",
+      "type": "line",
+      "x": 506.0,
+      "y": 418.0,
+      "width": 0,
+      "height": 122,
+      "angle": 0,
+      "strokeColor": "#efe870",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 1.6,
+      "strokeStyle": "dashed",
+      "roughness": 1,
+      "opacity": 75,
+      "groupIds": [],
+      "frameId": "p_comp",
+      "roundness": null,
+      "seed": 4152,
+      "version": 1,
+      "versionNonce": 4289,
+      "isDeleted": false,
+      "boundElements": null,
+      "updated": 1796510000000,
+      "link": null,
+      "locked": false,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          122
+        ]
+      ],
+      "lastCommittedPoint": null,
+      "startBinding": null,
+      "endBinding": null,
+      "startArrowhead": null,
+      "endArrowhead": null
+    },
+    {
+      "id": "cp_inf_halo",
+      "type": "ellipse",
+      "x": 490.0,
+      "y": 390.0,
+      "width": 32,
+      "height": 32,
+      "angle": 0,
+      "strokeColor": "transparent",
+      "backgroundColor": "#efe870",
+      "fillStyle": "solid",
+      "strokeWidth": 2.2,
+      "strokeStyle": "solid",
+      "roughness": 0,
+      "opacity": 26,
+      "groupIds": [],
+      "frameId": "p_comp",
+      "roundness": null,
+      "seed": 4426,
+      "version": 1,
+      "versionNonce": 4563,
+      "isDeleted": false,
+      "boundElements": null,
+      "updated": 1796510000000,
+      "link": null,
+      "locked": false
+    },
+    {
+      "id": "cp_inf_dot",
+      "type": "ellipse",
+      "x": 498.0,
+      "y": 398.0,
+      "width": 16,
+      "height": 16,
+      "angle": 0,
+      "strokeColor": "#efe870",
+      "backgroundColor": "#efe870",
+      "fillStyle": "solid",
+      "strokeWidth": 1.5,
+      "strokeStyle": "solid",
+      "roughness": 0,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": "p_comp",
+      "roundness": null,
+      "seed": 4700,
+      "version": 1,
+      "versionNonce": 4837,
+      "isDeleted": false,
+      "boundElements": null,
+      "updated": 1796510000000,
+      "link": null,
+      "locked": false
+    },
+    {
+      "id": "cp_lbl_exp",
+      "type": "text",
+      "x": 676.0,
+      "y": 180.0,
+      "width": 84.0,
+      "height": 27.0,
+      "angle": 0,
+      "strokeColor": "#f78b94",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 1,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": "p_comp",
+      "roundness": null,
+      "seed": 4974,
+      "version": 1,
+      "versionNonce": 5111,
+      "isDeleted": false,
+      "boundElements": null,
+      "updated": 1796510000000,
+      "link": null,
+      "locked": false,
+      "text": "复利轨迹",
+      "originalText": "复利轨迹",
+      "fontSize": 20,
+      "fontFamily": 5,
+      "textAlign": "left",
+      "verticalAlign": "top",
+      "containerId": null,
+      "autoResize": true,
+      "lineHeight": 1.25
+    },
+    {
+      "id": "cp_lbl_gap",
+      "type": "text",
+      "x": 494.0,
+      "y": 232.0,
+      "width": 112.0,
+      "height": 24.5,
+      "angle": 0,
+      "strokeColor": "#f78b94",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 1,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": "p_comp",
+      "roundness": null,
+      "seed": 5248,
+      "version": 1,
+      "versionNonce": 5385,
+      "isDeleted": false,
+      "boundElements": null,
+      "updated": 1796510000000,
+      "link": null,
+      "locked": false,
+      "text": "指数拉开差距",
+      "originalText": "指数拉开差距",
+      "fontSize": 18,
+      "fontFamily": 5,
+      "textAlign": "left",
+      "verticalAlign": "top",
+      "containerId": null,
+      "autoResize": true,
+      "lineHeight": 1.25
+    },
+    {
+      "id": "cp_lbl_lin",
+      "type": "text",
+      "x": 602.0,
+      "y": 376.0,
+      "width": 174.0,
+      "height": 23.2,
+      "angle": 0,
+      "strokeColor": "#5ca8ff",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 1,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": "p_comp",
+      "roundness": null,
+      "seed": 5522,
+      "version": 1,
+      "versionNonce": 5659,
+      "isDeleted": false,
+      "boundElements": null,
+      "updated": 1796510000000,
+      "link": null,
+      "locked": false,
+      "text": "线性预期（匀速加法）",
+      "originalText": "线性预期（匀速加法）",
+      "fontSize": 17,
+      "fontFamily": 5,
+      "textAlign": "left",
+      "verticalAlign": "top",
+      "containerId": null,
+      "autoResize": true,
+      "lineHeight": 1.25
+    },
+    {
+      "id": "cp_val_t",
+      "type": "text",
+      "x": 206.0,
+      "y": 290.0,
+      "width": 220.0,
+      "height": 47.0,
+      "angle": 0,
+      "strokeColor": "#92d852",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 1,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": "p_comp",
+      "roundness": null,
+      "seed": 5796,
+      "version": 1,
+      "versionNonce": 5933,
+      "isDeleted": false,
+      "boundElements": null,
+      "updated": 1796510000000,
+      "link": null,
+      "locked": false,
+      "text": "失望之谷\n实际产出暂时低于线性预期",
+      "originalText": "失望之谷\n实际产出暂时低于线性预期",
+      "fontSize": 18,
+      "fontFamily": 5,
+      "textAlign": "left",
+      "verticalAlign": "top",
+      "containerId": null,
+      "autoResize": true,
+      "lineHeight": 1.25
+    },
+    {
+      "id": "cp_val_a",
+      "type": "arrow",
+      "x": 290.0,
+      "y": 346.0,
+      "width": 38,
+      "height": 120,
+      "angle": 0,
+      "strokeColor": "#92d852",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 2.2,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": "p_comp",
+      "roundness": null,
+      "seed": 6070,
+      "version": 1,
+      "versionNonce": 6207,
+      "isDeleted": false,
+      "boundElements": null,
+      "updated": 1796510000000,
+      "link": null,
+      "locked": false,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          38,
+          120
+        ]
+      ],
+      "lastCommittedPoint": null,
+      "startBinding": null,
+      "endBinding": null,
+      "startArrowhead": null,
+      "endArrowhead": "arrow"
+    },
+    {
+      "id": "cp_inf_a",
+      "type": "arrow",
+      "x": 522.0,
+      "y": 420.0,
+      "width": 32,
+      "height": 32,
+      "angle": 0,
+      "strokeColor": "#efe870",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 2.1,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": "p_comp",
+      "roundness": null,
+      "seed": 6344,
+      "version": 1,
+      "versionNonce": 6481,
+      "isDeleted": false,
+      "boundElements": null,
+      "updated": 1796510000000,
+      "link": null,
+      "locked": false,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          32,
+          32
+        ]
+      ],
+      "lastCommittedPoint": null,
+      "startBinding": null,
+      "endBinding": null,
+      "startArrowhead": null,
+      "endArrowhead": "arrow"
+    },
+    {
+      "id": "cp_inf_t",
+      "type": "text",
+      "x": 528.0,
+      "y": 460.0,
+      "width": 220.0,
+      "height": 24.5,
+      "angle": 0,
+      "strokeColor": "#efe870",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 1,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": "p_comp",
+      "roundness": null,
+      "seed": 6618,
+      "version": 1,
+      "versionNonce": 6755,
+      "isDeleted": false,
+      "boundElements": null,
+      "updated": 1796510000000,
+      "link": null,
+      "locked": false,
+      "text": "拐点：越过这里才开始起飞",
+      "originalText": "拐点：越过这里才开始起飞",
+      "fontSize": 18,
+      "fontFamily": 5,
+      "textAlign": "left",
+      "verticalAlign": "top",
+      "containerId": null,
+      "autoResize": true,
+      "lineHeight": 1.25
+    },
+    {
+      "id": "cp_f_hdr",
+      "type": "text",
+      "x": 860.0,
+      "y": 196.0,
+      "width": 251.0,
+      "height": 28.2,
+      "angle": 0,
+      "strokeColor": "#f3f2ec",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 1,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": "p_comp",
+      "roundness": null,
+      "seed": 6892,
+      "version": 1,
+      "versionNonce": 7029,
+      "isDeleted": false,
+      "boundElements": null,
+      "updated": 1796510000000,
+      "link": null,
+      "locked": false,
+      "text": "每天进步 1%，持续一年：",
+      "originalText": "每天进步 1%，持续一年：",
+      "fontSize": 21,
+      "fontFamily": 5,
+      "textAlign": "left",
+      "verticalAlign": "top",
+      "containerId": null,
+      "autoResize": true,
+      "lineHeight": 1.25
+    },
+    {
+      "id": "cp_f_lin",
+      "type": "text",
+      "x": 860.0,
+      "y": 246.0,
+      "width": 296.1,
+      "height": 28.2,
+      "angle": 0,
+      "strokeColor": "#5ca8ff",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 1,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": "p_comp",
+      "roundness": null,
+      "seed": 7166,
+      "version": 1,
+      "versionNonce": 7303,
+      "isDeleted": false,
+      "boundElements": null,
+      "updated": 1796510000000,
+      "link": null,
+      "locked": false,
+      "text": "线性：1 + 0.01 × 365 = 4.65",
+      "originalText": "线性：1 + 0.01 × 365 = 4.65",
+      "fontSize": 21,
+      "fontFamily": 5,
+      "textAlign": "left",
+      "verticalAlign": "top",
+      "containerId": null,
+      "autoResize": true,
+      "lineHeight": 1.25
+    },
+    {
+      "id": "cp_f_exp-t0",
+      "type": "text",
+      "x": 860.0,
+      "y": 294.0,
+      "width": 125.5,
+      "height": 33.2,
+      "angle": 0,
+      "strokeColor": "#f78b94",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 1,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [
+        "grp-cp_f_exp"
+      ],
+      "frameId": "p_comp",
+      "roundness": null,
+      "seed": 7440,
+      "version": 1,
+      "versionNonce": 7577,
+      "isDeleted": false,
+      "boundElements": null,
+      "updated": 1796510000000,
+      "link": null,
+      "locked": false,
+      "text": "复利：1.01",
+      "originalText": "复利：1.01",
+      "fontSize": 25,
+      "fontFamily": 5,
+      "textAlign": "left",
+      "verticalAlign": "top",
+      "containerId": null,
+      "autoResize": true,
+      "lineHeight": 1.25
+    },
+    {
+      "id": "cp_f_exp-t1",
+      "type": "text",
+      "x": 980.25,
+      "y": 288.0,
+      "width": 36.1,
+      "height": 22.6,
+      "angle": 0,
+      "strokeColor": "#f78b94",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 1,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [
+        "grp-cp_f_exp"
+      ],
+      "frameId": "p_comp",
+      "roundness": null,
+      "seed": 7714,
+      "version": 1,
+      "versionNonce": 7851,
+      "isDeleted": false,
+      "boundElements": null,
+      "updated": 1796510000000,
+      "link": null,
+      "locked": false,
+      "text": "365",
+      "originalText": "365",
+      "fontSize": 16.5,
+      "fontFamily": 5,
+      "textAlign": "left",
+      "verticalAlign": "top",
+      "containerId": null,
+      "autoResize": true,
+      "lineHeight": 1.25
+    },
+    {
+      "id": "cp_f_exp-t2",
+      "type": "text",
+      "x": 1022.61,
+      "y": 294.0,
+      "width": 81.5,
+      "height": 33.2,
+      "angle": 0,
+      "strokeColor": "#f78b94",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 1,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [
+        "grp-cp_f_exp"
+      ],
+      "frameId": "p_comp",
+      "roundness": null,
+      "seed": 7988,
+      "version": 1,
+      "versionNonce": 8125,
+      "isDeleted": false,
+      "boundElements": null,
+      "updated": 1796510000000,
+      "link": null,
+      "locked": false,
+      "text": "≈ 37.8",
+      "originalText": "≈ 37.8",
+      "fontSize": 25,
+      "fontFamily": 5,
+      "textAlign": "left",
+      "verticalAlign": "top",
+      "containerId": null,
+      "autoResize": true,
+      "lineHeight": 1.25
+    },
+    {
+      "id": "cp_f_exp_ul",
+      "type": "line",
+      "x": 860.0,
+      "y": 333.2,
+      "width": 243.11,
+      "height": 0.0,
+      "angle": 0,
+      "strokeColor": "#f78b94",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 2.4,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": "p_comp",
+      "roundness": null,
+      "seed": 8262,
+      "version": 1,
+      "versionNonce": 8399,
+      "isDeleted": false,
+      "boundElements": null,
+      "updated": 1796510000000,
+      "link": null,
+      "locked": false,
+      "points": [
+        [
+          0,
+          0.0
+        ],
+        [
+          243.11,
+          0.0
+        ]
+      ],
+      "lastCommittedPoint": null,
+      "startBinding": null,
+      "endBinding": null,
+      "startArrowhead": null,
+      "endArrowhead": null
+    },
+    {
+      "id": "cp_r1",
+      "type": "text",
+      "x": 860.0,
+      "y": 376.0,
+      "width": 235.0,
+      "height": 54.5,
+      "angle": 0,
+      "strokeColor": "#f3f2ec",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 1,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": "p_comp",
+      "roundness": null,
+      "seed": 8536,
+      "version": 1,
+      "versionNonce": 8673,
+      "isDeleted": false,
+      "boundElements": null,
+      "updated": 1796510000000,
+      "link": null,
+      "locked": false,
+      "text": "前期慢，不是努力白费，\n是基数还没滚大。",
+      "originalText": "前期慢，不是努力白费，\n是基数还没滚大。",
+      "fontSize": 21,
+      "fontFamily": 5,
+      "textAlign": "left",
+      "verticalAlign": "top",
+      "containerId": null,
+      "autoResize": true,
+      "lineHeight": 1.25
+    },
+    {
+      "id": "cp_r2_bar",
+      "type": "line",
+      "x": 842.0,
+      "y": 468.0,
+      "width": 0,
+      "height": 58,
+      "angle": 0,
+      "strokeColor": "#efe870",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 3.0,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": "p_comp",
+      "roundness": null,
+      "seed": 8810,
+      "version": 1,
+      "versionNonce": 8947,
+      "isDeleted": false,
+      "boundElements": null,
+      "updated": 1796510000000,
+      "link": null,
+      "locked": false,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          58
+        ]
+      ],
+      "lastCommittedPoint": null,
+      "startBinding": null,
+      "endBinding": null,
+      "startArrowhead": null,
+      "endArrowhead": null
+    },
+    {
+      "id": "cp_r2",
+      "type": "text",
+      "x": 860.0,
+      "y": 468.0,
+      "width": 236.8,
+      "height": 54.5,
+      "angle": 0,
+      "strokeColor": "#efe870",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 1,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": "p_comp",
+      "roundness": null,
+      "seed": 9084,
+      "version": 1,
+      "versionNonce": 9221,
+      "isDeleted": false,
+      "boundElements": null,
+      "updated": 1796510000000,
+      "link": null,
+      "locked": false,
+      "text": "前 80% 的时间在蓄力，\n后 20% 才看见跃迁。",
+      "originalText": "前 80% 的时间在蓄力，\n后 20% 才看见跃迁。",
+      "fontSize": 21,
+      "fontFamily": 5,
+      "textAlign": "left",
+      "verticalAlign": "top",
+      "containerId": null,
+      "autoResize": true,
+      "lineHeight": 1.25
+    },
+    {
+      "id": "cp_foot_1",
+      "type": "text",
+      "x": 118.0,
+      "y": 622.0,
+      "width": 73.0,
+      "height": 30.8,
+      "angle": 0,
+      "strokeColor": "#f3f2ec",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 1,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": "p_comp",
+      "roundness": null,
+      "seed": 9358,
+      "version": 1,
+      "versionNonce": 9495,
+      "isDeleted": false,
+      "boundElements": null,
+      "updated": 1796510000000,
+      "link": null,
+      "locked": false,
+      "text": "不要在",
+      "originalText": "不要在",
+      "fontSize": 23,
+      "fontFamily": 5,
+      "textAlign": "left",
+      "verticalAlign": "top",
+      "containerId": null,
+      "autoResize": true,
+      "lineHeight": 1.25
+    },
+    {
+      "id": "cp_foot_2",
+      "type": "text",
+      "x": 190.0,
+      "y": 622.0,
+      "width": 142.0,
+      "height": 30.8,
+      "angle": 0,
+      "strokeColor": "#f3f2ec",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 1,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": "p_comp",
+      "roundness": null,
+      "seed": 9632,
+      "version": 1,
+      "versionNonce": 9769,
+      "isDeleted": false,
+      "boundElements": null,
+      "updated": 1796510000000,
+      "link": null,
+      "locked": false,
+      "text": "跨过拐点之前",
+      "originalText": "跨过拐点之前",
+      "fontSize": 23,
+      "fontFamily": 5,
+      "textAlign": "left",
+      "verticalAlign": "top",
+      "containerId": null,
+      "autoResize": true,
+      "lineHeight": 1.25
+    },
+    {
+      "id": "cp_foot_ul",
+      "type": "line",
+      "x": 190.0,
+      "y": 657.8,
+      "width": 142.0,
+      "height": 1.0,
+      "angle": 0,
+      "strokeColor": "#efe870",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 2.6,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": "p_comp",
+      "roundness": null,
+      "seed": 9906,
+      "version": 1,
+      "versionNonce": 10043,
+      "isDeleted": false,
+      "boundElements": null,
+      "updated": 1796510000000,
+      "link": null,
+      "locked": false,
+      "points": [
+        [
+          0.0,
+          0.0
+        ],
+        [
+          142.0,
+          -1.0
+        ]
+      ],
+      "lastCommittedPoint": null,
+      "startBinding": null,
+      "endBinding": null,
+      "startArrowhead": null,
+      "endArrowhead": null
+    },
+    {
+      "id": "cp_foot_3",
+      "type": "text",
+      "x": 334.0,
+      "y": 622.0,
+      "width": 326.0,
+      "height": 30.8,
+      "angle": 0,
+      "strokeColor": "#f3f2ec",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 1,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": "p_comp",
+      "roundness": null,
+      "seed": 10180,
+      "version": 1,
+      "versionNonce": 10317,
+      "isDeleted": false,
+      "boundElements": null,
+      "updated": 1796510000000,
+      "link": null,
+      "locked": false,
+      "text": "，用线性的尺子否定指数过程。",
+      "originalText": "，用线性的尺子否定指数过程。",
+      "fontSize": 23,
+      "fontFamily": 5,
+      "textAlign": "left",
+      "verticalAlign": "top",
+      "containerId": null,
+      "autoResize": true,
+      "lineHeight": 1.25
+    }
+  ],
+  "appState": {
+    "gridSize": null,
+    "viewBackgroundColor": "#272727"
+  },
+  "files": {}
+}

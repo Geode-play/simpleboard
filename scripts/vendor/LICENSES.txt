@@ -1,0 +1,13 @@
+Third-Party Open-Source Assets in scripts/vendor/
+
+1. Excalifont (Excalifont-Latin.woff2, Excalifont-Greek.woff2)
+   Copyright (c) 2024 by Excalidraw. All rights reserved.
+   SIL Open Font License 1.1. See Excalifont-OFL.txt for the full text.
+
+2. Xiaolai (Xiaolai-Regular.ttf, auto-cached into scripts/.font-cache/ on first run)
+   Copyright (c) LXGW / kose-font contributors (derived from SetoFont).
+   Licensed under the SIL Open Font License, Version 1.1 (https://scripts.sil.org/OFL).
+
+3. Rough.js (rough.js v4.6.6)
+   Copyright (c) 2019 Preet Shihn.
+   MIT License. See Rough.js-MIT.txt for the full text.
